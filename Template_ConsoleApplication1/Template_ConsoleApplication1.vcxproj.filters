@@ -18,9 +18,15 @@
     <ClCompile Include="Template_ConsoleApplication1.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="stock.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="trendAnalyzer.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="stock.h">
       <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>
